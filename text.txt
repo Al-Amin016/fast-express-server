@@ -1,0 +1,8 @@
+create a express server
+/*
+mkdir fastExpress-server
+open file
+npm init-y
+npm install express typescript types-node pg
+
+*/
